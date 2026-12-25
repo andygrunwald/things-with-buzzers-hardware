@@ -26,6 +26,7 @@ Start today having fun, and make people happy by providing them an unforgettable
 - [Alternative hardware buzzer projects](#alternative-hardware-buzzer-projects)
 - [Contribute](#contribute)
 - [Acknowledgments](#acknowledgments)
+- [License](#license)
 
 ## How we build and run them
 
@@ -209,3 +210,7 @@ Without them, this project would not happen.
 
 Lars has designed and built the complete hardware.
 Matthias helped a lot with the software and motivation part 😀
+
+## License
+
+This project is licensed under the [Apache License 2.0](./LICENSE).
