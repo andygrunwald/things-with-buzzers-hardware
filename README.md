@@ -26,6 +26,7 @@ Start today having fun, and make people happy by providing them an unforgettable
 - [Alternative hardware buzzer projects](#alternative-hardware-buzzer-projects)
 - [Contribute](#contribute)
 - [Acknowledgments](#acknowledgments)
+- [License](#license)
 
 ## How we build and run them
 
@@ -100,15 +101,11 @@ This makes it easier to assemble and disassemble the setup.
 </p>
 
 We used [EasyEDA](https://easyeda.com/) to design the printed circuit board (PCB).
-**We made the project public. Check it out at [RPI 4Button LED HUB from derebbe @ EasyEDA](https://easyeda.com/derebbe/RPI-4Button-LED-HUB)**.
+**You can find all Gerber files in our [Raspberry Pi Hat Gerber folder](./raspberry-pi-hat-gerber/)**.
 
-The EasyEDA project shows you which resistor, transistor or pin has to be placed.
-Furthermore, you can [order the pre-designed PCB at EasyEDA](https://docs.easyeda.com/en/PCB/Order-PCB).
+With these files, you can order the pre-designed PCB from a PCB manufacturer.
 Pre-designed, in this case, means: You get the circuit board and need to place the components on it.
 All wholes are pre-defined, and all components are connected already.
-
-If you want to create the circuit board on your own, you can find all Gerber files in our [Raspberry Pi Hat Gerber folder](./raspberry-pi-hat-gerber/).
-You can also do a fresh export from [our project on EasyEDA](https://easyeda.com/derebbe/RPI-4Button-LED-HUB).
 
 If this is done, place the hat on the GPIOs on top of the Raspberry Pi.
 By this, you are good to go!
@@ -213,3 +210,7 @@ Without them, this project would not happen.
 
 Lars has designed and built the complete hardware.
 Matthias helped a lot with the software and motivation part 😀
+
+## License
+
+This project is licensed under the [Apache License 2.0](./LICENSE).
