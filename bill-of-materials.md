@@ -25,7 +25,7 @@ Please multiply it according to the number of buzzers you want to build.
 
 * Print material for a 3D printer in a color of your choice (the button case)
 * The buzzer itself (e.g., on [ebay germany](https://www.ebay.de/itm/100mm-Selbstruck-Convex-Taster-Spiel-Vending-Machine-Control-Microswitch/182433206826?hash=item2a79ddd22a:g:xBYAAOSwlx9cLb5Y) or [AliExpress](https://www.aliexpress.com/item/32757761221.html?spm=a2g1y.12024536.productList_117902197.pic_9)) - Make sure that they are 100mm big and not the small arcade buttons
-* [A USB male connector](https://www.amazon.com/USB-Connector-Conwork-Straight-Replacement/dp/B072MCHX41?th=1)
+* A USB female connector
 * [Breadboard jumper wires](https://www.amazon.com/Foxnovo-Breadboard-Jumper-Wires-Female/dp/B00PBZMN7C/ref=sr_1_4?keywords=jumper+wired+cable&qid=1567943470&s=gateway&sr=8-4)
 * [Pin header connectors](https://www.amazon.com/Glarks-Connector-Assortment-Stackable-Breakaway/dp/B07CWSXY7P/ref=sr_1_10?keywords=connector+pins&qid=1567943511&s=gateway&sr=8-10)
 * A small piece of a [circuit board](https://www.amazon.com/uxcell-Universal-Printed-Circuit-Soldering/dp/B07FK6TDD5/ref=sr_1_20_sspa?keywords=circuit+board&qid=1567943631&s=gateway&sr=8-20-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExRkNFVVhQN1BFU0xEJmVuY3J5cHRlZElkPUEwMTU4NDcyMVNNNllNSExRWFJWMiZlbmNyeXB0ZWRBZElkPUEwOTc0NTAxMkEwVEJQWFFETU1HWSZ3aWRnZXROYW1lPXNwX210ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) (to cut and solder)
@@ -38,7 +38,7 @@ The Pi hat is only needed and built once (for four buzzers).
 PS: The circuit board itself (without components on it) is fully designed at [our EasyEDA project](https://easyeda.com/derebbe/RPI-4Button-LED-HUB) and can be ordered from there. By this, you don't have to connect the components by yourself, only add them onto the board.
 
 * A [circuit board](https://www.amazon.com/uxcell-Universal-Printed-Circuit-Soldering/dp/B07FK6TDD5/ref=sr_1_20_sspa?keywords=circuit+board&qid=1567943631&s=gateway&sr=8-20-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExRkNFVVhQN1BFU0xEJmVuY3J5cHRlZElkPUEwMTU4NDcyMVNNNllNSExRWFJWMiZlbmNyeXB0ZWRBZElkPUEwOTc0NTAxMkEwVEJQWFFETU1HWSZ3aWRnZXROYW1lPXNwX210ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) (to cut and solder)
-* 4 x [USB male connector](https://www.amazon.com/USB-Connector-Conwork-Straight-Replacement/dp/B072MCHX41?th=1)
+* 4 x USB female connector
 * 4 x resistor 100Ω
 * 4 x resistor 10KΩ
 * 4 x resistor 470Ω
